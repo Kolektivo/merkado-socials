@@ -2,6 +2,26 @@
 
 What the numbers and the Product Lead's edits taught us. The weekly run adds a dated entry at the top. Keep each entry short: findings, one change to try, and the result of last week's change.
 
+## 29 Nov 2026: weekly run, week 48 numbers
+
+Numbers (Metricool, posts 23 to 29 Nov, read 29 Nov):
+- Partner with Merkado (Mon 12:15): Instagram reach 7, 22 views, 1 share (the first share since launch week); Facebook reach 2.
+- Rentals under XCG 3.000 carousel (Wed 12:15): Instagram reach 5, 17 views; Facebook reach 1.
+- Price drops carousel (Fri 12:15, 2 days old): Instagram reach 3, 7 views; Facebook reach 0.
+- Stories (Mon Vista Royal, Thu Sell it on Merkado): published on both networks this time; Metricool still reports no story reach.
+- Instagram followers 17 (16 on 22 Nov). No saves or comments on any week 48 post, no Facebook link clicks.
+- Week 47 posts a week later: comment section Instagram 9, Facebook 4; homes for sale carousel Instagram 9, Facebook 6; cars under XCG 15.000 Instagram 7, Facebook 1.
+
+Findings:
+1. Listing carousels fell this week: Instagram 5 and 3 against 9 and 7 the week before, Facebook 1 and 0. The brand and seller post (Partner) again out-reached both carousels and earned the only share. Brand, data and guide posts are what travel so far.
+2. Last week's test, the three-seller price-drop carousel, is behind the under-XCG 15.000 carousel at the same age (Instagram 3 against 6 after two days). Too early to call; re-read next Sunday.
+3. Days and times: Metricool's Facebook best time (22 to 29 Nov) is unchanged, weekday peak 10:00 to 12:00 (Wednesday 12:00 15.834, Monday 10:00 15.247). Instagram still has no best-time data. No reason to move a slot; the schedule stays.
+4. Supply: live counts fell to 236 cars (261 on 22 Nov) and 518 real estate (528): 360 for sale, 158 for rent. Carteam is the only car seller adding stock; SeriDomi photos all carry the banner. A week with a car carousel then needs Carteam, CuraCars and Economic together, which leaves no seller for a car story. This week the Thursday slot became the December Partner story.
+5. Data issues for merkado-cw: SeriDomi Kia Carnival 2020 is XCG 35.500 at SeriDomi (sale price) and XCG 40.000 on merkado.cw; CuraCars Grand Caravan 2016 shows 89.123 km (another mileage ending in 123); Real Estate Caribe's Jan Thiel penthouse is EUR 2.200 at the source and XCG 4.320 on merkado.cw (about 0.7% above today's rate); Sunset Realtors' Royal Vista listing uses 3D renders as its photos; CuraCars' BYD F3 photo is a WhatsApp screenshot.
+
+Change to try next week: none to the schedule (no signal points to a move). Content test: the first Before you buy guide (an 8-slide checklist carousel, Mon 30 Nov), made to be saved and shared; compare its saves and shares with the comment-section and Partner posts.
+Result of last week's change (three-seller price-drop carousel): not better so far (finding 2).
+
 ## 22 Nov 2026: weekly run, week 47 numbers
 
 Numbers (Metricool, posts 16 to 22 Nov, read 22 Nov):

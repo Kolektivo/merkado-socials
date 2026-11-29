@@ -68,21 +68,34 @@ Planned and drafted by the weekly run on Sun 22 Nov. Captions, checks and Metric
 
 | Date | Time | Slot | Template | Content | Angle | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| Mon 23 Nov | 12:15 | Feed (violet) | M2 layout, new design | Partner with Merkado for dealerships and agencies, live counts 22 Nov (261 cars, 528 real estate). Option B drafted, option A on Social HQ | Partners | scheduled (approved 22 Nov) |
-| Mon 23 Nov | 19:00 | Story | S1 (style C) | Land in Vista Royal, Jan Thiel, 2.390 m², XCG 3.800.500,-, the first property listed directly on Merkado (private seller, 16 Nov) | Native listing, just added | scheduled (approved 22 Nov) |
-| Wed 25 Nov | 12:15 | Feed (paper) | Real estate carousel (5 slides) | Rentals under XCG 3.000: Brakkeput Abou (Real Estate Caribe), Bottelier (Moret), Jan Thiel (At Home) | Bargain | scheduled (approved 22 Nov) |
-| Thu 26 Nov | 19:00 | Story | M2 layout, story size | Sell it on Merkado: list free, 2 listings, WhatsApp (monthly Sell story) | Sellers | scheduled (approved 22 Nov) |
-| Fri 27 Nov | 12:15 | Feed (violet) | Car carousel (5 slides) | Price drops this week: Honda Civic 2020 (CuraCars), Chevrolet Tahoe 2009 (Carteam), Haval H6 2020 (Economic) | Verified price drops | scheduled (approved 22 Nov) |
+| Mon 23 Nov | 12:15 | Feed (violet) | M2 layout, new design | Partner with Merkado for dealerships and agencies, live counts 22 Nov (261 cars, 528 real estate). Option B drafted, option A on Social HQ | Partners | published (IG reach 7, 1 share; FB reach 2) |
+| Mon 23 Nov | 19:00 | Story | S1 (style C) | Land in Vista Royal, Jan Thiel, 2.390 m², XCG 3.800.500,-, the first property listed directly on Merkado (private seller, 16 Nov) | Native listing, just added | published |
+| Wed 25 Nov | 12:15 | Feed (paper) | Real estate carousel (5 slides) | Rentals under XCG 3.000: Brakkeput Abou (Real Estate Caribe), Bottelier (Moret), Jan Thiel (At Home) | Bargain | published (IG reach 5, FB reach 1) |
+| Thu 26 Nov | 19:00 | Story | M2 layout, story size | Sell it on Merkado: list free, 2 listings, WhatsApp (monthly Sell story) | Sellers | published |
+| Fri 27 Nov | 12:15 | Feed (violet) | Car carousel (5 slides) | Price drops this week: Honda Civic 2020 (CuraCars), Chevrolet Tahoe 2009 (Carteam), Haval H6 2020 (Economic) | Verified price drops | published (IG reach 3, FB reach 0 after 2 days) |
 
-### Week 49 and later (planned)
+### Week 49 (30 Nov to 6 Dec)
+
+Planned and drafted by the weekly run on Sun 29 Nov. Captions, checks and Metricool ids: `captions/2026-W49.md`. Figma page 142:148. No schedule change this week.
+
+| Date | Time | Slot | Template | Content | Angle | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| Mon 30 Nov | 12:15 | Feed (paper) | M6 (paper version) + M7 (8 slides) | Before you buy: used car checklist, 7 checks from the merkado.cw Resource | Guide | drafted |
+| Tue 1 Dec | 19:00 | Story | S1 (style C) | Furnished 3-bedroom house in Grote Berg, XCG 672.869,-, RE/MAX BonBini Curaçao | Just added | drafted |
+| Wed 2 Dec | 12:15 | Feed (violet) | Real estate carousel (5 slides) | 2-bedroom rentals near the beach, XCG 3.500 to 3.750: Jan Thiel (At Home), Mambo Beach (Sunset Realtors), Piscadera (Moret) | Beach areas, season | drafted |
+| Thu 3 Dec | 19:00 | Story | Partner option B, story size | Partner with Merkado, live counts 29 Nov (236 cars, 518 real estate) | Partners (December story) | drafted |
+| Fri 4 Dec | 12:15 | Feed (paper) | Car carousel (5 slides) | 7 seats for the family: Dodge Grand Caravan 2016 (CuraCars), Ford Explorer 2013 (Carteam), Nissan Pathfinder 2019 (Economic) | Family, holidays | drafted |
+
+No car story this week: Carteam, CuraCars and Economic are all in Friday's carousel and SeriDomi photos carry the banner. The Renault Sandero (Carteam, XCG 7.500) waits for week 50.
+
+### Week 50 and later (planned)
 
 | Date | Time | Slot | Template | Content | Status |
 | --- | --- | --- | --- | --- | --- |
-| Mon 30 Nov | 12:15 | Feed | T05 + T06, paper cover | Before you buy: used car checklist (from merkado.cw/resources/used-car-checklist-curacao) | planned |
-| Mon 7 Dec | 12:15 | Feed | M3 or M4, paper | Island Index, first full week of December, counts live that day | planned |
+| Mon 7 Dec | 12:15 | Feed | M3 or M4 (paper only) | Island Index, first full week of December, counts live that day. Mon 7 Dec is a violet slot by the grid, so the week 50 run decides the order (for example a violet What's new or List on Merkado Monday and the Island Index later) | planned |
 
 
-Grid order (Product Lead, 29 Oct): feed posts alternate paper and violet. From the launch: Thu 29 Oct paper, Fri 30 Oct violet, Mon 2 Nov paper, Wed 4 Nov violet, Fri 6 Nov paper, Mon 9 Nov violet, Wed 11 Nov paper, Fri 13 Nov paper (car slide first, Product Lead 8 Nov), Mon 16 Nov paper, Wed 18 Nov violet, Fri 20 Nov paper, Mon 23 Nov violet, Wed 25 Nov paper, Fri 27 Nov violet (checked 22 Nov), so Mon 30 Nov is paper. The business-pages What's new post waits until Weber & Weber has listings on its page (it showed none on 29 Oct).
+Grid order (Product Lead, 29 Oct): feed posts alternate paper and violet. From the launch: Thu 29 Oct paper, Fri 30 Oct violet, Mon 2 Nov paper, Wed 4 Nov violet, Fri 6 Nov paper, Mon 9 Nov violet, Wed 11 Nov paper, Fri 13 Nov paper (car slide first, Product Lead 8 Nov), Mon 16 Nov paper, Wed 18 Nov violet, Fri 20 Nov paper, Mon 23 Nov violet, Wed 25 Nov paper, Fri 27 Nov violet (checked 22 Nov), Mon 30 Nov paper, Wed 2 Dec violet, Fri 4 Dec paper (checked 29 Nov), so Mon 7 Dec is violet. The business-pages What's new post waits until Weber & Weber has listings on its page (it showed none on 29 Oct).
 
 From Fri 6 Nov every car and real estate carousel caption ends with the soft seller line (playbook section 4, "Earning money, the natural way").
 

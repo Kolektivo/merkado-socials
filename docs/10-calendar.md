@@ -80,11 +80,11 @@ Planned and drafted by the weekly run on Sun 29 Nov. Captions, checks and Metric
 
 | Date | Time | Slot | Template | Content | Angle | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| Mon 30 Nov | 12:15 | Feed (paper) | M6 (paper version) + M7 (8 slides) | Before you buy: used car checklist, 7 checks from the merkado.cw Resource | Guide | drafted |
-| Tue 1 Dec | 19:00 | Story | S1 (style C) | Furnished 3-bedroom house in Grote Berg, XCG 672.869,-, RE/MAX BonBini Curaçao | Just added | drafted |
-| Wed 2 Dec | 12:15 | Feed (violet) | Real estate carousel (5 slides) | 2-bedroom rentals near the beach, XCG 3.500 to 3.750: Jan Thiel (At Home), Mambo Beach (Sunset Realtors), Piscadera (Moret) | Beach areas, season | drafted |
-| Thu 3 Dec | 19:00 | Story | Partner option B, story size | Partner with Merkado, live counts 29 Nov (236 cars, 518 real estate) | Partners (December story) | drafted |
-| Fri 4 Dec | 12:15 | Feed (paper) | Car carousel (5 slides) | 7 seats for the family: Dodge Grand Caravan 2016 (CuraCars), Ford Explorer 2013 (Carteam), Nissan Pathfinder 2019 (Economic) | Family, holidays | drafted |
+| Mon 30 Nov | 12:15 | Feed (paper) | M6 (paper version) + M7 (8 slides) | Before you buy: used car checklist, 7 checks from the merkado.cw Resource | Guide | scheduled (approved 29 Nov) |
+| Tue 1 Dec | 19:00 | Story | S1 (style C) | Furnished 3-bedroom house in Grote Berg, XCG 672.869,-, RE/MAX BonBini Curaçao | Just added | scheduled (approved 29 Nov) |
+| Wed 2 Dec | 12:15 | Feed (violet) | Real estate carousel (5 slides) | 2-bedroom rentals near the beach, XCG 3.500 to 3.750: Jan Thiel (At Home), Mambo Beach (Sunset Realtors), Piscadera (Moret) | Beach areas, season | scheduled (approved 29 Nov) |
+| Thu 3 Dec | 19:00 | Story | Partner option B, story size | Partner with Merkado, live counts 29 Nov (236 cars, 518 real estate) | Partners (December story) | scheduled (approved 29 Nov) |
+| Fri 4 Dec | 12:15 | Feed (paper) | Car carousel (5 slides) | 7 seats for the family: Dodge Grand Caravan 2016 (CuraCars), Ford Explorer 2013 (Carteam), Nissan Pathfinder 2019 (Economic) | Family, holidays | scheduled (approved 29 Nov) |
 
 No car story this week: Carteam, CuraCars and Economic are all in Friday's carousel and SeriDomi photos carry the banner. The Renault Sandero (Carteam, XCG 7.500) waits for week 50.
 

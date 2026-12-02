@@ -92,7 +92,9 @@ No car story this week: Carteam, CuraCars and Economic are all in Friday's carou
 
 | Date | Time | Slot | Template | Content | Status |
 | --- | --- | --- | --- | --- | --- |
-| Mon 7 Dec | 12:15 | Feed | M3 or M4 (paper only) | Island Index, first full week of December, counts live that day. Mon 7 Dec is a violet slot by the grid, so the week 50 run decides the order (for example a violet What's new or List on Merkado Monday and the Island Index later) | planned |
+| Mon 7 Dec | 12:15 | Feed | T05 cover + T06 slides (violet) | What's new: Plus (XCG 75 a month) and Business (XCG 300 a month) plans can now be bought on merkado.cw/pricing (live since 29 Nov, found by the daily check 2 Dec). Prices and plan contents copied from /pricing on the day the week 50 run drafts it. Product Lead, 2 Dec: "plan this for next week" | planned |
+| Week 50, day set by the run | 19:00 | Story | Story, violet | Plus and Business plans, same facts as Monday's post, points to merkado.cw/pricing | planned |
+| Week 50, later paper slot | 12:15 | Feed | M3 or M4 (paper only) | Island Index, first full week of December, counts live that day (moved off Mon 7 Dec for the plans post) | planned |
 
 
 Grid order (Product Lead, 29 Oct): feed posts alternate paper and violet. From the launch: Thu 29 Oct paper, Fri 30 Oct violet, Mon 2 Nov paper, Wed 4 Nov violet, Fri 6 Nov paper, Mon 9 Nov violet, Wed 11 Nov paper, Fri 13 Nov paper (car slide first, Product Lead 8 Nov), Mon 16 Nov paper, Wed 18 Nov violet, Fri 20 Nov paper, Mon 23 Nov violet, Wed 25 Nov paper, Fri 27 Nov violet (checked 22 Nov), Mon 30 Nov paper, Wed 2 Dec violet, Fri 4 Dec paper (checked 29 Nov), so Mon 7 Dec is violet. The business-pages What's new post waits until Weber & Weber has listings on its page (it showed none on 29 Oct).

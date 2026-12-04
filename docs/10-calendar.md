@@ -84,7 +84,7 @@ Planned and drafted by the weekly run on Sun 29 Nov. Captions, checks and Metric
 | Tue 1 Dec | 19:00 | Story | S1 (style C) | Furnished 3-bedroom house in Grote Berg, XCG 672.869,-, RE/MAX BonBini Curaçao | Just added | scheduled (approved 29 Nov) |
 | Wed 2 Dec | 12:15 | Feed (violet) | Real estate carousel (5 slides) | 2-bedroom rentals near the beach, XCG 3.500 to 3.750: Jan Thiel (At Home), Mambo Beach (Sunset Realtors), Piscadera (Moret) | Beach areas, season | scheduled (approved 29 Nov) |
 | Thu 3 Dec | 19:00 | Story | Partner option B, story size | Partner with Merkado, live counts 29 Nov (236 cars, 518 real estate) | Partners (December story) | scheduled (approved 29 Nov) |
-| Fri 4 Dec | 12:15 | Feed (paper) | Car carousel (5 slides) | 7 seats for the family: Dodge Grand Caravan 2016 (CuraCars), Ford Explorer 2013 (Carteam), Nissan Pathfinder 2019 (Economic) | Family, holidays | scheduled (approved 29 Nov) |
+| Fri 4 Dec | 12:15 | Feed (paper) | Car carousel (5 slides) | 7 seats for the family: Dodge Grand Caravan 2016 (CuraCars), Ford Explorer 2013 (Carteam), Nissan Pathfinder 2019 (Economic) | Family, holidays | draft, skipped 4 Dec (Caravan gone from merkado.cw, no third seller); retry Fri 11 Dec |
 
 No car story this week: Carteam, CuraCars and Economic are all in Friday's carousel and SeriDomi photos carry the banner. The Renault Sandero (Carteam, XCG 7.500) waits for week 50.
 

@@ -2,6 +2,27 @@
 
 What the numbers and the Product Lead's edits taught us. The weekly run adds a dated entry at the top. Keep each entry short: findings, one change to try, and the result of last week's change.
 
+## 6 Dec 2026: weekly run, week 49 numbers and November report
+
+Numbers (Metricool, posts 30 Nov to 6 Dec, read 6 Dec):
+- Before you buy, used car checklist (Mon 12:15, 8 slides): Instagram reach 3, 8 views, no saves or shares; Facebook reach 2.
+- 2-bedroom rentals near the beach carousel (Wed 12:15): Instagram reach 3, 12 views; Facebook reach 2.
+- Stories (Tue Grote Berg, Thu Partner): published on both networks. Fri 7 seats carousel skipped (Caravan gone 4 Dec).
+- Instagram followers 18 on 5 Dec (17 on 29 Nov, 14 on 1 Nov). No saves, shares or comments on any week 49 post.
+- Week 48 a week later: Partner Instagram 7 (1 share), Facebook 3; rentals under XCG 3.000 Instagram 5, Facebook 3; price drops Instagram 3, Facebook 3.
+
+Findings:
+1. Last week's test failed: the guide, made to be saved, got the lowest Instagram reach of any feed post so far (3) and no saves. An 8-slide text carousel does not travel on an account this small.
+2. November's best posts by reach: homes for sale under XCG 500.000 (Instagram 9, Facebook 9, the only post to reach 9 on Facebook), the Ford Expedition price drop (Instagram 10, 54 views), family rentals (Instagram 10, 54 views) and the comment section, homes edition (Instagram 9). Real estate and single-car price posts beat brand and guide posts on reach; the Partner post earned the only share.
+3. Reach per post keeps sliding (Instagram 8 to 10 in mid November, 3 this week) while followers creep up (14 to 18 in a month). Nearly all reach is followers; Reels remain the open question for the 8-week review (20 Dec).
+4. Days and times: Metricool's Facebook best time (29 Nov to 6 Dec) still peaks weekdays 10:00 to 12:00 (Wednesday 12:00 15.834, Monday 10:00 15.247). Instagram still has no best-time data. No move.
+5. Supply and data: live counts fell again, 225 cars (236 on 29 Nov) and 522 real estate (358 for sale, 164 for rent). Native listings: 3 cars and 1 property (2 and 0 on 29 Oct). RE/MAX and Sunset Realtors show daily sub-1% "drops" from the EUR rate (noise, not posted). Moret's Brakkeput rental uses a photo file named "te koop" while the page says rent (page wins). The grid check found that a skipped Friday flips the next week's paper/violet order; the plans post moved from Monday to Wednesday.
+
+Change to try next week: none to the schedule. Content test: the Island Index (a data post) on Monday against the guide's Monday; compare reach, saves and shares.
+Result of last week's change (guide for saves): worse, finding 1.
+
+Monthly report, November 2026: Instagram 14 to 18 followers; 13 feed posts and 7 stories published; best post homes for sale under XCG 500.000 (reach 9 on both networks); 1 share (Partner post) and no saves all month; 4 native listings live on 6 Dec (3 cars, 1 property). Next month: Plus and Business What's new (9 Dec), List on Merkado landlords edition (14 Dec), and the 8-week review on 20 Dec (Reels from carousels, more real estate, fewer text-only posts).
+
 ## 29 Nov 2026: weekly run, week 48 numbers
 
 Numbers (Metricool, posts 23 to 29 Nov, read 29 Nov):

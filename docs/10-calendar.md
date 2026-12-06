@@ -80,24 +80,36 @@ Planned and drafted by the weekly run on Sun 29 Nov. Captions, checks and Metric
 
 | Date | Time | Slot | Template | Content | Angle | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| Mon 30 Nov | 12:15 | Feed (paper) | M6 (paper version) + M7 (8 slides) | Before you buy: used car checklist, 7 checks from the merkado.cw Resource | Guide | scheduled (approved 29 Nov) |
-| Tue 1 Dec | 19:00 | Story | S1 (style C) | Furnished 3-bedroom house in Grote Berg, XCG 672.869,-, RE/MAX BonBini Curaçao | Just added | scheduled (approved 29 Nov) |
-| Wed 2 Dec | 12:15 | Feed (violet) | Real estate carousel (5 slides) | 2-bedroom rentals near the beach, XCG 3.500 to 3.750: Jan Thiel (At Home), Mambo Beach (Sunset Realtors), Piscadera (Moret) | Beach areas, season | scheduled (approved 29 Nov) |
-| Thu 3 Dec | 19:00 | Story | Partner option B, story size | Partner with Merkado, live counts 29 Nov (236 cars, 518 real estate) | Partners (December story) | scheduled (approved 29 Nov) |
+| Mon 30 Nov | 12:15 | Feed (paper) | M6 (paper version) + M7 (8 slides) | Before you buy: used car checklist, 7 checks from the merkado.cw Resource | Guide | published (IG reach 3, FB reach 2, no saves) |
+| Tue 1 Dec | 19:00 | Story | S1 (style C) | Furnished 3-bedroom house in Grote Berg, XCG 672.869,-, RE/MAX BonBini Curaçao | Just added | published |
+| Wed 2 Dec | 12:15 | Feed (violet) | Real estate carousel (5 slides) | 2-bedroom rentals near the beach, XCG 3.500 to 3.750: Jan Thiel (At Home), Mambo Beach (Sunset Realtors), Piscadera (Moret) | Beach areas, season | published (IG reach 3, FB reach 2) |
+| Thu 3 Dec | 19:00 | Story | Partner option B, story size | Partner with Merkado, live counts 29 Nov (236 cars, 518 real estate) | Partners (December story) | published (both networks) |
 | Fri 4 Dec | 12:15 | Feed (paper) | Car carousel (5 slides) | 7 seats for the family: Dodge Grand Caravan 2016 (CuraCars), Ford Explorer 2013 (Carteam), Nissan Pathfinder 2019 (Economic) | Family, holidays | draft, skipped 4 Dec (Caravan gone from merkado.cw, no third seller); retry Fri 11 Dec |
 
 No car story this week: Carteam, CuraCars and Economic are all in Friday's carousel and SeriDomi photos carry the banner. The Renault Sandero (Carteam, XCG 7.500) waits for week 50.
 
-### Week 50 and later (planned)
+### Week 50 (7 to 13 Dec)
+
+Planned and drafted by the weekly run on Sun 6 Dec. Captions, checks and Metricool ids: `captions/2026-W50.md`. Figma page 146:416. No schedule change this week.
+
+| Date | Time | Slot | Template | Content | Angle | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| Mon 7 Dec | 12:15 | Feed (paper) | M4 | Island Index: top neighbourhoods, live counts 6 Dec (Jan Thiel 48, Blue Bay 45 of 522) | Data, first full week of the month | drafted |
+| Tue 8 Dec | 19:00 | Story | S2 (style B) | 3-bedroom house for rent in Brakkeput, XCG 1.850,- a month, Moret Real Estate (on merkado.cw since 5 Dec) | Just added, rent under XCG 3.000 | drafted |
+| Wed 9 Dec | 12:15 | Feed (violet) | C1 cover layout + M7 (4 slides) | What's new: Plus (XCG 75 a month) and Business (XCG 300 a month) plans, Free still XCG 0; facts copied from /pricing on 6 Dec (Product Lead 2 Dec: "plan this for next week") | News, sellers | drafted |
+| Thu 10 Dec | 19:00 | Story | Partner story layout, violet | Plus and Business plans, same facts as Wednesday | News, sellers | drafted |
+| Fri 11 Dec | 12:15 | Feed (paper) | Car carousel (5 slides) | 7 seats for the family (retry of 4 Dec): Ford Explorer 2013 (Carteam), Chevrolet Tahoe 2015 (CuraCars, replaces the Caravan), Nissan Pathfinder 2019 (Economic) | Family, holidays | drafted |
+
+No real estate carousel this week: the plans post takes Wednesday. Grid check 6 Dec: Fri 4 Dec was skipped, so Wed 2 Dec (violet) is the last feed post and Monday must be paper; the plans post moved from Monday to Wednesday. The Renault Sandero (Carteam) waits again: Carteam is in Friday's carousel.
+
+### Week 51 and later (planned)
 
 | Date | Time | Slot | Template | Content | Status |
 | --- | --- | --- | --- | --- | --- |
-| Mon 7 Dec | 12:15 | Feed | T05 cover + T06 slides (violet) | What's new: Plus (XCG 75 a month) and Business (XCG 300 a month) plans can now be bought on merkado.cw/pricing (live since 29 Nov, found by the daily check 2 Dec). Prices and plan contents copied from /pricing on the day the week 50 run drafts it. Product Lead, 2 Dec: "plan this for next week" | planned |
-| Week 50, day set by the run | 19:00 | Story | Story, violet | Plus and Business plans, same facts as Monday's post, points to merkado.cw/pricing | planned |
-| Week 50, later paper slot | 12:15 | Feed | M3 or M4 (paper only) | Island Index, first full week of December, counts live that day (moved off Mon 7 Dec for the plans post) | planned |
+| Mon 14 Dec | 12:15 | Feed (violet) | M2 | List on Merkado, landlords edition, counts live that day | planned |
 
 
-Grid order (Product Lead, 29 Oct): feed posts alternate paper and violet. From the launch: Thu 29 Oct paper, Fri 30 Oct violet, Mon 2 Nov paper, Wed 4 Nov violet, Fri 6 Nov paper, Mon 9 Nov violet, Wed 11 Nov paper, Fri 13 Nov paper (car slide first, Product Lead 8 Nov), Mon 16 Nov paper, Wed 18 Nov violet, Fri 20 Nov paper, Mon 23 Nov violet, Wed 25 Nov paper, Fri 27 Nov violet (checked 22 Nov), Mon 30 Nov paper, Wed 2 Dec violet, Fri 4 Dec paper (checked 29 Nov), so Mon 7 Dec is violet. The business-pages What's new post waits until Weber & Weber has listings on its page (it showed none on 29 Oct).
+Grid order (Product Lead, 29 Oct): feed posts alternate paper and violet. From the launch: Thu 29 Oct paper, Fri 30 Oct violet, Mon 2 Nov paper, Wed 4 Nov violet, Fri 6 Nov paper, Mon 9 Nov violet, Wed 11 Nov paper, Fri 13 Nov paper (car slide first, Product Lead 8 Nov), Mon 16 Nov paper, Wed 18 Nov violet, Fri 20 Nov paper, Mon 23 Nov violet, Wed 25 Nov paper, Fri 27 Nov violet (checked 22 Nov), Mon 30 Nov paper, Wed 2 Dec violet, Fri 4 Dec skipped, so Mon 7 Dec paper, Wed 9 Dec violet, Fri 11 Dec paper (checked 6 Dec), Mon 14 Dec violet. The business-pages What's new post waits until Weber & Weber has listings on its page (it showed none on 29 Oct).
 
 From Fri 6 Nov every car and real estate carousel caption ends with the soft seller line (playbook section 4, "Earning money, the natural way").
 

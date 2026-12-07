@@ -94,7 +94,7 @@ Planned and drafted by the weekly run on Sun 6 Dec. Captions, checks and Metrico
 
 | Date | Time | Slot | Template | Content | Angle | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| Mon 7 Dec | 12:15 | Feed (paper) | M4 | Island Index: top neighbourhoods, live counts 6 Dec (Jan Thiel 48, Blue Bay 45 of 522) | Data, first full week of the month | draft: approved 7 Dec at 12:38, after its 12:15 slot; new time waits for the Product Lead |
+| Mon 7 Dec | 17:00 | Feed (paper) | M4 | Island Index: top neighbourhoods, live counts 6 Dec (Jan Thiel 48, Blue Bay 45 of 522) | Data, first full week of the month | scheduled (approved 7 Dec; moved from 12:15 to 17:00 by the Product Lead, the reply came after 12:15) |
 | Tue 8 Dec | 19:00 | Story | S2 (style B) | 3-bedroom house for rent in Brakkeput, XCG 1.850,- a month, Moret Real Estate (on merkado.cw since 5 Dec) | Just added, rent under XCG 3.000 | scheduled (approved 7 Dec) |
 | Wed 9 Dec | 12:15 | Feed (violet) | C1 cover layout + M7 (4 slides) | What's new: Plus (XCG 75 a month) and Business (XCG 300 a month) plans, Free still XCG 0; facts copied from /pricing on 6 Dec (Product Lead 2 Dec: "plan this for next week") | News, sellers | scheduled (approved 7 Dec) |
 | Thu 10 Dec | 19:00 | Story | Partner story layout, violet | Plus and Business plans, same facts as Wednesday | News, sellers | scheduled (approved 7 Dec) |

@@ -98,7 +98,7 @@ Planned and drafted by the weekly run on Sun 6 Dec. Captions, checks and Metrico
 | Tue 8 Dec | 19:00 | Story | S2 (style B) | 3-bedroom house for rent in Brakkeput, XCG 1.850,- a month, Moret Real Estate (on merkado.cw since 5 Dec) | Just added, rent under XCG 3.000 | scheduled (approved 7 Dec) |
 | Wed 9 Dec | 12:15 | Feed (violet) | C1 cover layout + M7 (4 slides) | What's new: Plus (XCG 75 a month) and Business (XCG 300 a month) plans, Free still XCG 0; facts copied from /pricing on 6 Dec (Product Lead 2 Dec: "plan this for next week") | News, sellers | scheduled (approved 7 Dec) |
 | Thu 10 Dec | 19:00 | Story | Partner story layout, violet | Plus and Business plans, same facts as Wednesday | News, sellers | scheduled (approved 7 Dec) |
-| Fri 11 Dec | 12:15 | Feed (paper) | Car carousel (5 slides) | 7 seats for the family (retry of 4 Dec): Chevrolet Tahoe 2015 (CuraCars, replaces the Caravan), Nissan Pathfinder 2019 (Economic), Kia Carnival 2020 (SeriDomi, replaces the Explorer, gone 8 Dec) | Family, holidays | draft again 8 Dec, needs new approval |
+| Fri 11 Dec | 12:15 | Feed (paper) | Car carousel (5 slides) | 7 seats for the family (retry of 4 Dec): Chevrolet Tahoe 2015 (CuraCars, replaces the Caravan), Nissan Pathfinder 2019 (Economic), Kia Carnival 2020 (SeriDomi, replaces the Explorer, gone 8 Dec) | Family, holidays | draft again 8 Dec; Kia Carnival gone 9 Dec, no third seller, needs a decision |
 
 No real estate carousel this week: the plans post takes Wednesday. Grid check 6 Dec: Fri 4 Dec was skipped, so Wed 2 Dec (violet) is the last feed post and Monday must be paper; the plans post moved from Monday to Wednesday. The Renault Sandero (Carteam) waits again: Carteam is in Friday's carousel.
 

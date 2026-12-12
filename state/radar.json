@@ -1,9 +1,9 @@
 {
   "repo": "Kolektivo/merkado-cw",
   "branch": "main",
-  "last_commit": "1d742c8",
-  "last_commit_title": "Merge pull request #53 from Kolektivo/docs/record-sunset-and-security-updates",
-  "last_checked": "2026-12-11",
+  "last_commit": "3ab6f14",
+  "last_commit_title": "Merge pull request #55 from Kolektivo/fix/car-trim-extraction",
+  "last_checked": "2026-12-12",
   "counts": {
     "date": "2026-11-25",
     "cars_active": 261,

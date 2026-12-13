@@ -108,11 +108,11 @@ Planned and drafted by the weekly run on Sun 13 Dec. Captions, checks and Metric
 
 | Date | Time | Slot | Template | Content | Angle | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| Mon 14 Dec | 12:15 | Feed (paper) | M2, paper version | List on Merkado, landlords edition: all 168 rentals come from agencies (13 Dec) | Sellers (December seller post) | drafted |
-| Tue 15 Dec | 19:00 | Story | S2 (style B) | Furnished 2-bedroom apartment for rent in Cas Grandi, XCG 2.900,- a month, Sunset Realtors | Bargain, rent under XCG 3.000 | drafted |
-| Wed 16 Dec | 12:15 | Feed (violet) | Real estate carousel (5 slides) | Homes for sale under XCG 500.000: Cabo Verde (RE/MAX), Santa Rosa (Real Estate Caribe), Pietermaai (Kostabon) | Bargain | drafted |
-| Thu 17 Dec | 19:00 | Story | S1 (style C) | 4-bedroom house on a 948 m² lot in Mahaai, XCG 575.485,-, Keller Williams | Just added | drafted |
-| Fri 18 Dec | 12:15 | Feed (paper) | Car carousel (5 slides) | Cars under XCG 15.000: VW Voyage 2013 (Economic, was XCG 8.900), Renault Sandero 2012 (Carteam), Kia Picanto 2017 (CuraCars) | Bargain | drafted |
+| Mon 14 Dec | 12:15 | Feed (paper) | M2, paper version | List on Merkado, landlords edition: all 168 rentals come from agencies (13 Dec) | Sellers (December seller post) | scheduled (approved 13 Dec) |
+| Tue 15 Dec | 19:00 | Story | S2 (style B) | Furnished 2-bedroom apartment for rent in Cas Grandi, XCG 2.900,- a month, Sunset Realtors | Bargain, rent under XCG 3.000 | scheduled (approved 13 Dec, title fixed first) |
+| Wed 16 Dec | 12:15 | Feed (violet) | Real estate carousel (5 slides) | Homes for sale under XCG 500.000: Cabo Verde (RE/MAX), Santa Rosa (Real Estate Caribe), Pietermaai (Kostabon) | Bargain | scheduled (approved 13 Dec) |
+| Thu 17 Dec | 19:00 | Story | S1 (style C) | 4-bedroom house on a 948 m² lot in Mahaai, XCG 575.485,-, Keller Williams | Just added | scheduled (approved 13 Dec) |
+| Fri 18 Dec | 12:15 | Feed (paper) | Car carousel (5 slides) | Cars under XCG 15.000: VW Voyage 2013 (Economic, was XCG 8.900), Renault Sandero 2012 (Carteam), Kia Picanto 2017 (CuraCars) | Bargain | scheduled (approved 13 Dec) |
 
 Grid check 13 Dec: Fri 11 Dec was skipped, so Wed 9 Dec (violet) is the last feed post and Monday must be paper; the landlords post uses a paper version of M2 (the playbook allows paper and violet List on Merkado). Mon 21 Dec violet.
 

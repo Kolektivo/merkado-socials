@@ -2,6 +2,25 @@
 
 What the numbers and the Product Lead's edits taught us. The weekly run adds a dated entry at the top. Keep each entry short: findings, one change to try, and the result of last week's change.
 
+## 13 Dec 2026: weekly run, week 50 numbers
+
+Numbers (Metricool, posts 7 to 13 Dec, read 13 Dec):
+- Island Index neighbourhoods (Mon 17:00, moved by the Product Lead): Instagram reach 4, 16 views, 1 like; Facebook reach 3, 5 impressions, 1 link click, 3 clicks (the first Facebook link click since 22 Nov).
+- Plus and Business plans carousel (Wed 12:15): Instagram reach 3, 4 views, 1 like; Facebook reach 1.
+- Stories (Tue Brakkeput, Thu plans): published on Instagram (Metricool counts 1 story on 8 and 10 Dec). Fri 7 seats carousel skipped (Kia Carnival gone 9 Dec).
+- Instagram followers 19 on 12 Dec (18 on 5 Dec). No saves, shares or comments on any week 50 post.
+- Week 49 a week later: used car guide Instagram 5, Facebook 2; beach rentals Instagram 4, Facebook 2.
+
+Findings:
+1. Last week's test: the Island Index (data) beat the guide on its Monday: Instagram 4 vs 3 after a week (guide now 5 after two), views 16 vs 10, Facebook 3 vs 2 plus the only link click. A small win for data posts over text guides, at a later hour (17:00).
+2. The What's new plans carousel is the weakest feed post so far (Instagram 3, 4 views; Facebook 1). A text-only pricing post does not travel; paid features stay plain news, not a regular series.
+3. Days and times: Metricool's Facebook best time (6 to 13 Dec) is unchanged, weekday peak 10:00 to 12:00 (Wednesday 12:00 15.834, Monday 10:00 15.247; Monday 17:00 13.011). Instagram still has no best-time data. The Monday 17:00 post did not beat 12:15 posts by 30%. No move.
+4. Supply: cars fell to 189 (225 on 6 Dec): Economic 129, Carteam 26, CuraCars 24, SeriDomi 8, native 2. Real estate 520 (352 for sale, 168 for rent; 1 native, no native rental). Economic cut 12 prices on 13 Dec (for example Kia Sportage 2023 XCG 48.900 to 41.900, Kia Forte 2023 31.900 to 26.900), a good pool for a price-drop carousel from 25 Dec, when the theme is 3 weeks old.
+5. Data issues for merkado-cw: Sunset Realtors' Cas Grandi rental moved XCG 3.000 to 3.400 (13 Nov) and 3.400 to 2.900 (11 Dec) and the source says "vanaf" (from) with availability 1 Sep 2026; At Home's PODS Bungalows (Jan Thiel) list several units as one villa with 3 bedrooms; Moret's Montaña new-build photo is a render with a highlight box.
+
+Change to try next week: none to the schedule. Content test: a seller post for landlords (Mon 14 Dec, paper) against the November seller posts (List on Merkado Instagram 6, Partner Instagram 7 with 1 share); compare reach, shares and profile visits.
+Result of last week's change (Island Index vs guide on Monday): better (finding 1).
+
 ## 6 Dec 2026: weekly run, week 49 numbers and November report
 
 Numbers (Metricool, posts 30 Nov to 6 Dec, read 6 Dec):

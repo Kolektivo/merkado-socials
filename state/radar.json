@@ -1,9 +1,9 @@
 {
   "repo": "Kolektivo/merkado-cw",
   "branch": "main",
-  "last_commit": "3ab6f14",
-  "last_commit_title": "Merge pull request #55 from Kolektivo/fix/car-trim-extraction",
-  "last_checked": "2026-12-13",
+  "last_commit": "4b49a73",
+  "last_commit_title": "Merge pull request #57 from Kolektivo/fix/car-expiry-accuracy",
+  "last_checked": "2026-12-14",
   "counts": {
     "date": "2026-11-25",
     "cars_active": 261,
@@ -20,7 +20,7 @@
     {
       "id": "cars-300",
       "rule": "cars_active >= 300",
-      "hit": null
+      "hit": "2026-12-14 (330 active cars, /api/cars/count; not posted yet)"
     },
     {
       "id": "cars-400",

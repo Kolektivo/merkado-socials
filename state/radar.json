@@ -1,9 +1,9 @@
 {
   "repo": "Kolektivo/merkado-cw",
   "branch": "main",
-  "last_commit": "4b49a73",
-  "last_commit_title": "Merge pull request #57 from Kolektivo/fix/car-expiry-accuracy",
-  "last_checked": "2026-12-15",
+  "last_commit": "8128bc0",
+  "last_commit_title": "Merge pull request #62 from Kolektivo/feat/developments-go-live",
+  "last_checked": "2026-12-16",
   "counts": {
     "date": "2026-11-25",
     "cars_active": 261,

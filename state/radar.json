@@ -1,9 +1,9 @@
 {
   "repo": "Kolektivo/merkado-cw",
   "branch": "main",
-  "last_commit": "8128bc0",
-  "last_commit_title": "Merge pull request #62 from Kolektivo/feat/developments-go-live",
-  "last_checked": "2026-12-16",
+  "last_commit": "8cc4f4a",
+  "last_commit_title": "Merge pull request #65 from Kolektivo/fix/whatsapp-more-info-message",
+  "last_checked": "2026-12-17",
   "counts": {
     "date": "2026-11-25",
     "cars_active": 261,

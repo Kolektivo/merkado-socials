@@ -1,9 +1,9 @@
 {
   "repo": "Kolektivo/merkado-cw",
   "branch": "main",
-  "last_commit": "8cc4f4a",
-  "last_commit_title": "Merge pull request #65 from Kolektivo/fix/whatsapp-more-info-message",
-  "last_checked": "2026-12-17",
+  "last_commit": "6b0492d",
+  "last_commit_title": "Merge pull request #67 from Kolektivo/feat/tarper-29-availability-update",
+  "last_checked": "2026-12-18",
   "counts": {
     "date": "2026-11-25",
     "cars_active": 261,

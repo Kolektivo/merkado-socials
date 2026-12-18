@@ -121,6 +121,7 @@ Grid check 13 Dec: Fri 11 Dec was skipped, so Wed 9 Dec (violet) is the last fee
 | Date | Time | Slot | Template | Content | Status |
 | --- | --- | --- | --- | --- | --- |
 | Sun 20 Dec | | Review | | 8-week review: mix, times, Reels from carousels (Product Lead decision) | planned |
+| Sun 20 Dec run | | Story | S1 (style C), "Featured on Merkado" | Must plan: Featured 3-bedroom villa with pool, Sunset Heights, XCG 765.000, Weber & Weber (merkado.cw/real-estate/stylish-3br-villa-with-pool-in-friendly-gated-sunset-heights), Featured until 24 Dec 13:19 UTC, so the story must run by Wed 23 Dec. Product Lead said to include it in Sunday's plan (18 Dec). Pre-flight again when drafted; needs his approval before scheduling | planned |
 | Thu 31 Dec | 19:00 | Story | M2 story | Monthly Sell it on Merkado story | planned |
 
 Grid order (Product Lead, 29 Oct): feed posts alternate paper and violet. From the launch: Thu 29 Oct paper, Fri 30 Oct violet, Mon 2 Nov paper, Wed 4 Nov violet, Fri 6 Nov paper, Mon 9 Nov violet, Wed 11 Nov paper, Fri 13 Nov paper (car slide first, Product Lead 8 Nov), Mon 16 Nov paper, Wed 18 Nov violet, Fri 20 Nov paper, Mon 23 Nov violet, Wed 25 Nov paper, Fri 27 Nov violet (checked 22 Nov), Mon 30 Nov paper, Wed 2 Dec violet, Fri 4 Dec skipped, so Mon 7 Dec paper, Wed 9 Dec violet, Fri 11 Dec skipped, so Mon 14 Dec paper, Wed 16 Dec violet, Fri 18 Dec paper (checked 13 Dec), Mon 21 Dec violet. The business-pages What's new post waits until Weber & Weber has listings on its page (it showed none on 29 Oct).

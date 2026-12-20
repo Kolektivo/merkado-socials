@@ -8,7 +8,7 @@ How the agent is built and how a post is made. Values that change per project li
 | --- | --- | --- |
 | This repo | The agent's memory: rules, style, calendar, learnings, logs, rendered images | GitHub `Kolektivo/merkado-socials` (public, so Metricool can read image URLs) |
 | Skills | Step-by-step procedures any Claude session can run | `.claude/skills/` (weekly-run, daily-check, make-post) |
-| Cloud routines | Start a fresh Claude cloud session on a timer that runs a skill | claude.ai/code/routines: "Merkado social weekly run" (Sun 16:37 Curaçao, Opus, `trig_01HeGprXitgepcTdbMh6SJAj`), "Merkado social daily check" (daily 07:36, Sonnet, `trig_01MmHKSctQ3PKpsYHdy9iAUT`). Connectors: Figma and Metricool only (no mail or chat tools, so a run cannot message anyone outside the Claude app) |
+| Cloud routines | Start a fresh Claude cloud session on a timer that runs a skill | claude.ai/code/routines: "Merkado social weekly run" (Sun 16:37 Curaçao, Opus, `trig_01WbXfpZeuJRoHrhVDiqx3g1`), "Merkado social daily check" (daily 07:36, Sonnet, `trig_012WF9ntieWojzv6vJ4aacUw`). Connectors: Figma and Metricool only (no mail or chat tools, so a run cannot message anyone outside the Claude app) |
 | Figma | Locked templates and every rendered post | File `Km2x15bnTmb9R8LbnEvQTT` |
 | Figma Weave | AI photo expansion (outpainting) | Needs the Product Lead's Figma account linked to Weave |
 | Metricool | Drafts, approval, publishing, analytics, best times | Brand "Merkado Curaçao", blogId `7589417` |
@@ -20,9 +20,9 @@ Interactive work (new templates, campaigns, fixes) happens in Claude Code or Cur
 
 ## Network access for cloud runs
 
-Cloud runs (Claude Code routines) can only reach the domains their cloud environment allows. Both routines use the **Merkado** cloud environment (`env_018jLZKnrPEUDVuAwCD31mfS`, created 14 Nov 2026), which exists only for these runs; the account's Default environment is not used. The Figma and Metricool connectors do not need an entry: connector traffic goes through Anthropic, not the session's network. GitHub is allowed by default.
+Cloud runs (Claude Code routines) can only reach the domains their cloud environment allows. Since 20 Dec 2026 both routines belong to the Merkado Claude account (moved from the earlier account) and run in that account's **Default** cloud environment (`env_013n72uBo3YvhnWexTDqd4dX`), set to full network access by the Product Lead. The list below is the minimum the runs need: use it if the environment is ever switched back to Custom. The Figma and Metricool connectors do not need an entry: connector traffic goes through Anthropic, not the session's network. GitHub is allowed by default.
 
-Set it on claude.ai/code: environment selector (first control under the message box) → Cloud → hover the **Merkado** environment → settings icon → **Network access** → **Custom**, tick **Also include default domains**, and list one per line:
+Set it on claude.ai/code: environment selector (first control under the message box) → Cloud → hover the environment the runs use (now **Default**) → settings icon → **Network access** → **Custom**, tick **Also include default domains**, and list one per line:
 
 ```
 merkado.cw

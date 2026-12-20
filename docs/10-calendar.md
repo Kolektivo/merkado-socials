@@ -118,7 +118,7 @@ Grid check 13 Dec: Fri 11 Dec was skipped, so Wed 9 Dec (violet) is the last fee
 
 ### Week 52 (21 to 27 Dec)
 
-Planned and drafted by the weekly run on Sun 20 Dec. Captions, checks and Metricool ids: `captions/2026-W52.md`. Figma page 156:148. No schedule change this week. Cars move to Monday and homes to Friday: the two new native cars run within 7 days of listing, and the milestone (M5, paper only) needs the paper slot on Wednesday. Three stories this week (Featured rule plus the regular two, as in week 48).
+Planned and drafted by the weekly run on Sun 20 Dec. Captions, checks and Metricool ids: `captions/2026-W52.md`. Figma page 156:148. No schedule change this week. Approval board: https://claude.ai/artifact/4b685DVEckKNuoEACxbC8o (the Social HQ page TkELSi7UsrQCugHZ88b6im could not be opened from the Merkado account the runs moved to on 20 Dec). Cars move to Monday and homes to Friday: the two new native cars run within 7 days of listing, and the milestone (M5, paper only) needs the paper slot on Wednesday. Three stories this week (Featured rule plus the regular two, as in week 48).
 
 | Date | Time | Slot | Template | Content | Angle | Status |
 | --- | --- | --- | --- | --- | --- | --- |

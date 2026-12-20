@@ -2,6 +2,27 @@
 
 What the numbers and the Product Lead's edits taught us. The weekly run adds a dated entry at the top. Keep each entry short: findings, one change to try, and the result of last week's change.
 
+## 20 Dec 2026: weekly run, week 51 numbers and the 8-week review
+
+Numbers (Metricool, posts 14 to 20 Dec, read 20 Dec):
+- List on Merkado, landlords edition (Mon 12:15, paper): Instagram reach 7, 15 views; Facebook reach 1, 2 impressions.
+- Homes for sale under XCG 500.000 carousel (Wed 12:15): Instagram reach 9, 33 views (best feed post since 23 Nov); Facebook reach 2.
+- Cars under XCG 15.000 carousel (Fri 12:15): Instagram reach 6, 18 views after 2 days; Facebook reach 1.
+- Stories (Tue Cas Grandi, Thu Mahaai): published on both networks.
+- Instagram followers 21 on 19 Dec (19 on 13 Dec; +1 on 16 Dec and +1 on 17 Dec, the days of the homes carousel and the Mahaai story). No saves, shares or comments on any week 51 post.
+
+Findings:
+1. Last week's test: the landlords seller post (Instagram 7) matched the November seller posts (List on Merkado 6, Partner 7) and got no shares or profile action. Seller posts hold steady but do not grow the account; keep them at about 1 a month.
+2. Homes for sale under XCG 500.000 is now the best listing carousel two times in a row on Instagram (18 Nov: 8, 16 Dec: 9, 33 views). Affordable homes for sale are a theme to repeat every 3 to 4 weeks.
+3. Facebook reach keeps falling (feed posts 3 to 4 in November, 1 to 2 in December). Instagram holds at 6 to 9. Hypothesis 1 (Facebook out-reaches Instagram) is wrong for this Page so far.
+4. Days and times: Metricool's Facebook best time (13 to 19 Dec) still peaks on weekdays 10:00 to 12:00 (Wednesday 12:00 15.834, Monday 10:00 15.247). Instagram still returns no best-time data. Our 12:15 slot sits on the peak; no move.
+5. Supply: 348 cars on 20 Dec (Economic 267, up from 129 on 13 Dec; Carteam 38, CuraCars 24, SeriDomi 14, native 5) and 527 real estate (356 for sale, 171 for rent, 2 native). Three new native cars from two private sellers since 15 Dec, the most in one week so far. Data issues for merkado-cw: Sunset Realtors' Kaya Seru Bayan rental is "Sunset Heights" on merkado.cw but "Sun Valley" at the source (plot 358 vs 348 m²); realestatecaribe.com answered 406 to the check.
+
+8-week review (29 Oct to 20 Dec): 21 feed posts and 14 stories published (docs/10-calendar.md), 1 save (launch post), 2 shares (Partner 23 Nov, plans 9 Dec), no comments. Instagram followers 13 to 21; Facebook reach per post fell to 1 to 2. Brand and data posts out-reach listing carousels; listing carousels bring the few Facebook clicks. Days and times are settled (12:15 feed, 19:00 stories). The account reaches mostly its own followers, so more of the same will not grow it. Recommendation for the Product Lead: test Reels made from the weekly carousels (no cost, same real photos, Instagram's main route to non-followers), one a week for 4 weeks, and keep the rest of the rhythm. Boosts and Papiamentu stay open decisions.
+
+Change to try next week: none to the schedule. Content test: a car carousel of just-added native listings on Monday (two private sellers plus CuraCars) against Monday brand and seller posts (Instagram 6 to 8); compare reach, shares and profile visits.
+Result of last week's change (landlords seller post): same as the November seller posts (finding 1).
+
 ## 13 Dec 2026: weekly run, week 50 numbers
 
 Numbers (Metricool, posts 7 to 13 Dec, read 13 Dec):

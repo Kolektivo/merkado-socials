@@ -108,23 +108,37 @@ Planned and drafted by the weekly run on Sun 13 Dec. Captions, checks and Metric
 
 | Date | Time | Slot | Template | Content | Angle | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| Mon 14 Dec | 12:15 | Feed (paper) | M2, paper version | List on Merkado, landlords edition: all 168 rentals come from agencies (13 Dec) | Sellers (December seller post) | scheduled (approved 13 Dec) |
-| Tue 15 Dec | 19:00 | Story | S2 (style B) | Furnished 2-bedroom apartment for rent in Cas Grandi, XCG 2.900,- a month, Sunset Realtors | Bargain, rent under XCG 3.000 | scheduled (approved 13 Dec, title fixed first) |
-| Wed 16 Dec | 12:15 | Feed (violet) | Real estate carousel (5 slides) | Homes for sale under XCG 500.000: Cabo Verde (RE/MAX), Santa Rosa (Real Estate Caribe), Pietermaai (Kostabon) | Bargain | scheduled (approved 13 Dec) |
-| Thu 17 Dec | 19:00 | Story | S1 (style C) | 4-bedroom house on a 948 m² lot in Mahaai, XCG 575.485,-, Keller Williams | Just added | scheduled (approved 13 Dec) |
-| Fri 18 Dec | 12:15 | Feed (paper) | Car carousel (5 slides) | Cars under XCG 15.000: VW Voyage 2013 (Economic, was XCG 8.900), Renault Sandero 2012 (Carteam), Kia Picanto 2017 (CuraCars) | Bargain | scheduled (approved 13 Dec) |
+| Mon 14 Dec | 12:15 | Feed (paper) | M2, paper version | List on Merkado, landlords edition: all 168 rentals come from agencies (13 Dec) | Sellers (December seller post) | published (IG reach 7, FB reach 1) |
+| Tue 15 Dec | 19:00 | Story | S2 (style B) | Furnished 2-bedroom apartment for rent in Cas Grandi, XCG 2.900,- a month, Sunset Realtors | Bargain, rent under XCG 3.000 | published (both networks) |
+| Wed 16 Dec | 12:15 | Feed (violet) | Real estate carousel (5 slides) | Homes for sale under XCG 500.000: Cabo Verde (RE/MAX), Santa Rosa (Real Estate Caribe), Pietermaai (Kostabon) | Bargain | published (IG reach 9, FB reach 2) |
+| Thu 17 Dec | 19:00 | Story | S1 (style C) | 4-bedroom house on a 948 m² lot in Mahaai, XCG 575.485,-, Keller Williams | Just added | published (both networks) |
+| Fri 18 Dec | 12:15 | Feed (paper) | Car carousel (5 slides) | Cars under XCG 15.000: VW Voyage 2013 (Economic, was XCG 8.900), Renault Sandero 2012 (Carteam), Kia Picanto 2017 (CuraCars) | Bargain | published (IG reach 6, FB reach 1 after 2 days) |
 
 Grid check 13 Dec: Fri 11 Dec was skipped, so Wed 9 Dec (violet) is the last feed post and Monday must be paper; the landlords post uses a paper version of M2 (the playbook allows paper and violet List on Merkado). Mon 21 Dec violet.
 
-### Week 52 and later (planned)
+### Week 52 (21 to 27 Dec)
+
+Planned and drafted by the weekly run on Sun 20 Dec. Captions, checks and Metricool ids: `captions/2026-W52.md`. Figma page 156:148. No schedule change this week. Cars move to Monday and homes to Friday: the two new native cars run within 7 days of listing, and the milestone (M5, paper only) needs the paper slot on Wednesday. Three stories this week (Featured rule plus the regular two, as in week 48).
+
+| Date | Time | Slot | Template | Content | Angle | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| Mon 21 Dec | 12:15 | Feed (violet) | Car carousel (5 slides) | Just added this week: Ford Escape 2004 and Ford Edge 2017 (both listed directly on Merkado by private sellers), Volkswagen Beetle 2018 (CuraCars) | Native listings, just added | drafted |
+| Tue 22 Dec | 19:00 | Story | S1 (style C), "Featured on Merkado" | 3-bedroom villa with pool, Sunset Heights, XCG 765.000, Weber & Weber (Featured until 24 Dec 13:19 UTC) | Featured (rule 0) | drafted |
+| Wed 23 Dec | 12:15 | Feed (paper) | M5 | Island numbers: 348 cars and 527 properties, live counts 20 Dec (cars-300 milestone) | Data, milestone | drafted |
+| Thu 24 Dec | 19:00 | Story | S2 (style B) | 2019 Volkswagen Virtus, XCG 16.900,-, was XCG 18.900,- on 9 Dec, Carteam Willemstad | Verified price drop | drafted |
+| Fri 25 Dec | 12:15 | Feed (violet) | Real estate carousel (5 slides) | 2-bedroom rentals under XCG 3.000: Hanenberg (Moret), Montaña (RE/MAX), Cas Cora (Keller Williams) | Bargain | drafted |
+
+Grid check 20 Dec: Fri 18 Dec (paper) is the last feed post, so Mon 21 violet, Wed 23 paper, Fri 25 violet, Mon 28 paper.
+
+### Week 53 and later (planned)
 
 | Date | Time | Slot | Template | Content | Status |
 | --- | --- | --- | --- | --- | --- |
-| Sun 20 Dec | | Review | | 8-week review: mix, times, Reels from carousels (Product Lead decision) | planned |
-| Sun 20 Dec run | | Story | S1 (style C), "Featured on Merkado" | Must plan: Featured 3-bedroom villa with pool, Sunset Heights, XCG 765.000, Weber & Weber (merkado.cw/real-estate/stylish-3br-villa-with-pool-in-friendly-gated-sunset-heights), Featured until 24 Dec 13:19 UTC, so the story must run by Wed 23 Dec. Product Lead said to include it in Sunday's plan (18 Dec). Pre-flight again when drafted; needs his approval before scheduling | planned |
+| Sun 20 Dec | | Review | | 8-week review done (docs/11-learnings.md, 20 Dec); Reels from carousels waits for the Product Lead's decision | done |
 | Thu 31 Dec | 19:00 | Story | M2 story | Monthly Sell it on Merkado story | planned |
+| Mon 4 Jan | 12:15 | Feed | M4 or M3 | Island Index, first full week of January | planned |
 
-Grid order (Product Lead, 29 Oct): feed posts alternate paper and violet. From the launch: Thu 29 Oct paper, Fri 30 Oct violet, Mon 2 Nov paper, Wed 4 Nov violet, Fri 6 Nov paper, Mon 9 Nov violet, Wed 11 Nov paper, Fri 13 Nov paper (car slide first, Product Lead 8 Nov), Mon 16 Nov paper, Wed 18 Nov violet, Fri 20 Nov paper, Mon 23 Nov violet, Wed 25 Nov paper, Fri 27 Nov violet (checked 22 Nov), Mon 30 Nov paper, Wed 2 Dec violet, Fri 4 Dec skipped, so Mon 7 Dec paper, Wed 9 Dec violet, Fri 11 Dec skipped, so Mon 14 Dec paper, Wed 16 Dec violet, Fri 18 Dec paper (checked 13 Dec), Mon 21 Dec violet. The business-pages What's new post waits until Weber & Weber has listings on its page (it showed none on 29 Oct).
+Grid order (Product Lead, 29 Oct): feed posts alternate paper and violet. From the launch: Thu 29 Oct paper, Fri 30 Oct violet, Mon 2 Nov paper, Wed 4 Nov violet, Fri 6 Nov paper, Mon 9 Nov violet, Wed 11 Nov paper, Fri 13 Nov paper (car slide first, Product Lead 8 Nov), Mon 16 Nov paper, Wed 18 Nov violet, Fri 20 Nov paper, Mon 23 Nov violet, Wed 25 Nov paper, Fri 27 Nov violet (checked 22 Nov), Mon 30 Nov paper, Wed 2 Dec violet, Fri 4 Dec skipped, so Mon 7 Dec paper, Wed 9 Dec violet, Fri 11 Dec skipped, so Mon 14 Dec paper, Wed 16 Dec violet, Fri 18 Dec paper (checked 13 Dec), Mon 21 Dec violet, Wed 23 Dec paper, Fri 25 Dec violet (checked 20 Dec), Mon 28 Dec paper. The business-pages What's new post waits until Weber & Weber has listings on its page (it showed none on 29 Oct).
 
 From Fri 6 Nov every car and real estate carousel caption ends with the soft seller line (playbook section 4, "Earning money, the natural way").
 

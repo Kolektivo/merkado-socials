@@ -122,9 +122,9 @@ Planned and drafted by the weekly run on Sun 20 Dec. Captions, checks and Metric
 
 | Date | Time | Slot | Template | Content | Angle | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| Mon 21 Dec | 12:15 | Feed (violet) | Car carousel (5 slides) | Just added this week: Ford Escape 2004 and Ford Edge 2017 (both listed directly on Merkado by private sellers), Volkswagen Beetle 2018 (CuraCars) | Native listings, just added | drafted |
+| Mon 21 Dec | 12:15 | Feed (violet) | Car carousel (5 slides) | Just added this week: Ford Escape 2004 and Ford Edge 2017 (both listed directly on Merkado by private sellers), Volkswagen Beetle 2018 (CuraCars) | Native listings, just added | drafted (missed Monday unapproved; offered for Tue 22 Dec 12:15) |
 | Tue 22 Dec | 19:00 | Story | S1 (style C), "Featured on Merkado" | 3-bedroom villa with pool, Sunset Heights, XCG 765.000, Weber & Weber (Featured until 24 Dec 13:19 UTC) | Featured (rule 0) | drafted |
-| Wed 23 Dec | 12:15 | Feed (paper) | M5 | Island numbers: 348 cars and 527 properties, live counts 20 Dec (cars-300 milestone) | Data, milestone | drafted |
+| Wed 23 Dec | 12:15 | Feed (paper) | M5 | Island numbers: 348 cars and 527 properties, live counts 20 Dec (cars-300 milestone). Updated version 22 Dec: 346 cars, 906 properties (1.000 listings milestone) | Data, milestone | drafted (two versions, pick one) |
 | Thu 24 Dec | 19:00 | Story | S2 (style B) | 2019 Volkswagen Virtus, XCG 16.900,-, was XCG 18.900,- on 9 Dec, Carteam Willemstad | Verified price drop | drafted |
 | Fri 25 Dec | 12:15 | Feed (violet) | Real estate carousel (5 slides) | 2-bedroom rentals under XCG 3.000: Hanenberg (Moret), Montaña (RE/MAX), Cas Cora (Keller Williams) | Bargain | drafted |
 

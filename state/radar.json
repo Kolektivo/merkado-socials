@@ -1,13 +1,13 @@
 {
   "repo": "Kolektivo/merkado-cw",
   "branch": "main",
-  "last_commit": "437f27e",
-  "last_commit_title": "Merge pull request #97 from Kolektivo/fix/top-makelaar-duplicate-photos",
-  "last_checked": "2026-12-22",
+  "last_commit": "a31a53d",
+  "last_commit_title": "Merge pull request #104 from Kolektivo/fix/sold-status-beside-price",
+  "last_checked": "2026-12-23",
   "counts": {
-    "date": "2026-12-22",
-    "cars_active": 346,
-    "real_estate_active": 906,
+    "date": "2026-12-23",
+    "cars_active": 351,
+    "real_estate_active": 913,
     "real_estate_map_endpoint": 400,
     "source": "merkado.cw /api/cars/count and /api/real-estate (all pages), 8 Nov 2026. The map endpoint caps at 400."
   },
@@ -72,5 +72,5 @@
     "Property Match (private beta until it is a real Sentoo product)",
     "Merkado Rent Advance / merkado-labs"
   ],
-  "notes": "22 Dec: nine plus seven new real-estate agencies went live on 21 Dec (merkado-cw docs); 906 active properties from 26 agencies and native sellers, was 527 on 20 Dec. Updated island numbers drafted for Wed 23 Dec; a Now on Merkado agencies post is not drafted yet. 6 Nov: six new real-estate sources live with listings (At Home Curacao 129, Sunset Realtors 57, Real Estate Caribe 25, Kostabon 14, Ruseler 14, Joubert 7); not posted yet. Earlier: payments opened to all sellers (29 Oct). Full watchlist: docs/03-content-playbook.md section 9. 8 Nov (weekly run): real estate counts corrected, the map endpoint caps at 400; paged /api/real-estate shows 567 active. 2 Dec: Plus (XCG 75/month) and Business (XCG 300/month) plans show 'Get Plus' / 'Get Business' on merkado.cw/pricing and merkado-cw docs say running plans are live since 29 Nov: watchlist item 'Plus and Business plans online' went live; Product Lead 2 Dec: post it in week 50 (docs/10-calendar.md, Mon 7 Dec What's new + Story)."
+  "notes": "23 Dec: no news. Property Match still private beta, Developments 404 on merkado.cw, mortgage calculator and Under contract tag not released. Now on Merkado agencies post still not drafted. 22 Dec: nine plus seven new real-estate agencies went live on 21 Dec (merkado-cw docs); 906 active properties from 26 agencies and native sellers, was 527 on 20 Dec. Updated island numbers drafted for Wed 23 Dec; a Now on Merkado agencies post is not drafted yet. 6 Nov: six new real-estate sources live with listings (At Home Curacao 129, Sunset Realtors 57, Real Estate Caribe 25, Kostabon 14, Ruseler 14, Joubert 7); not posted yet. Earlier: payments opened to all sellers (29 Oct). Full watchlist: docs/03-content-playbook.md section 9. 8 Nov (weekly run): real estate counts corrected, the map endpoint caps at 400; paged /api/real-estate shows 567 active. 2 Dec: Plus (XCG 75/month) and Business (XCG 300/month) plans show 'Get Plus' / 'Get Business' on merkado.cw/pricing and merkado-cw docs say running plans are live since 29 Nov: watchlist item 'Plus and Business plans online' went live; Product Lead 2 Dec: post it in week 50 (docs/10-calendar.md, Mon 7 Dec What's new + Story)."
 }

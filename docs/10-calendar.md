@@ -122,20 +122,33 @@ Planned and drafted by the weekly run on Sun 20 Dec. Captions, checks and Metric
 
 | Date | Time | Slot | Template | Content | Angle | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| Mon 21 Dec | 12:15 | Feed (violet) | Car carousel (5 slides) | Just added this week: Ford Escape 2004 and Ford Edge 2017 (both listed directly on Merkado by private sellers), Volkswagen Beetle 2018 (CuraCars) | Native listings, just added | drafted (missed Monday unapproved; offered for Tue 22 Dec 12:15) |
-| Tue 22 Dec | 19:00 | Story | S1 (style C), "Featured on Merkado" | 3-bedroom villa with pool, Sunset Heights, XCG 765.000, Weber & Weber (Featured until 24 Dec 13:19 UTC) | Featured (rule 0) | drafted |
-| Wed 23 Dec | 12:15 | Feed (paper) | M5 | Island numbers: 348 cars and 527 properties, live counts 20 Dec (cars-300 milestone). Updated version 22 Dec: 346 cars, 906 properties (1.000 listings milestone) | Data, milestone | drafted (two versions, pick one) |
-| Thu 24 Dec | 19:00 | Story | S2 (style B) | 2019 Volkswagen Virtus, XCG 16.900,-, was XCG 18.900,- on 9 Dec, Carteam Willemstad | Verified price drop | drafted |
-| Fri 25 Dec | 12:15 | Feed (violet) | Real estate carousel (5 slides) | 2-bedroom rentals under XCG 3.000: Hanenberg (Moret), Montaña (RE/MAX), Cas Cora (Keller Williams) | Bargain | drafted |
+| Mon 21 Dec | 12:15 | Feed (violet) | Car carousel (5 slides) | Just added this week: Ford Escape 2004 and Ford Edge 2017 (both listed directly on Merkado by private sellers), Volkswagen Beetle 2018 (CuraCars) | Native listings, just added | skipped (not approved in time) |
+| Tue 22 Dec | 19:00 | Story | S1 (style C), "Featured on Merkado" | 3-bedroom villa with pool, Sunset Heights, XCG 765.000, Weber & Weber (Featured until 24 Dec 13:19 UTC) | Featured (rule 0) | skipped (not approved in time) |
+| Wed 23 Dec | 12:15 | Feed (paper) | M5 | Island numbers: 348 cars and 527 properties, live counts 20 Dec (cars-300 milestone). Updated version 22 Dec: 346 cars, 906 properties (1.000 listings milestone) | Data, milestone | skipped (not approved in time) |
+| Thu 24 Dec | 19:00 | Story | S2 (style B) | 2019 Volkswagen Virtus, XCG 16.900,-, was XCG 18.900,- on 9 Dec, Carteam Willemstad | Verified price drop | skipped (not approved in time) |
+| Fri 25 Dec | 12:15 | Feed (violet) | Real estate carousel (5 slides) | 2-bedroom rentals under XCG 3.000: Hanenberg (Moret), Montaña (RE/MAX), Cas Cora (Keller Williams) | Bargain | skipped (not approved in time) |
 
 Grid check 20 Dec: Fri 18 Dec (paper) is the last feed post, so Mon 21 violet, Wed 23 paper, Fri 25 violet, Mon 28 paper.
 
-### Week 53 and later (planned)
+### Week 53 (28 Dec to 3 Jan)
+
+Planned by the weekly run on Sun 27 Dec. Captions, checks and Metricool ids: `captions/2026-W53.md`. Approval board: https://claude.ai/artifact/4b685DVEckKNuoEACxbC8o. Figma opened in read-only mode on 27 Dec, so only the two posts with existing images are drafted. No schedule change this week.
+
+| Date | Time | Slot | Template | Content | Angle | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| Mon 28 Dec | 12:15 | Feed (violet) | Real estate carousel (4 slides) | 2-bedroom rentals under XCG 3.000: Hanenberg (Moret), Montaña (RE/MAX), Cas Cora (Keller Williams) | Bargain | drafted |
+| Tue 29 Dec | 19:00 | Story | S2 (style B) | 2010 Mazda BT-50, XCG 11.900,-, Carteam Willemstad | Just added, pickup under XCG 15.000 | planned (no image: Figma read-only) |
+| Wed 30 Dec | 12:15 | Feed (paper) | M5 | Island numbers: 351 cars and 1.125 properties, live counts 27 Dec | Data, milestone | planned (no image: Figma read-only) |
+| Thu 31 Dec | 19:00 | Story | M2 layout, story size | Sell it on Merkado (monthly Sell story, 26 Nov image) | Sellers | drafted |
+| Fri 1 Jan | 12:15 | Feed (violet) | Car carousel (5 slides) | SUVs under XCG 35.000: Ford Escape 2004 and Haval H6 2019 (private sellers), Changan CX70 2023 (Economic) | Native listings, price drop | planned (no image: Figma read-only) |
+
+Grid check 27 Dec: week 52 was skipped, so Fri 18 Dec (paper) is the last feed post: Mon 28 violet, Wed 30 paper, Fri 1 Jan violet, Mon 4 Jan paper.
+
+### Week 54 and later (planned)
 
 | Date | Time | Slot | Template | Content | Status |
 | --- | --- | --- | --- | --- | --- |
 | Sun 20 Dec | | Review | | 8-week review done (docs/11-learnings.md, 20 Dec); Reels from carousels waits for the Product Lead's decision | done |
-| Thu 31 Dec | 19:00 | Story | M2 story | Monthly Sell it on Merkado story | planned |
 | Mon 4 Jan | 12:15 | Feed | M4 or M3 | Island Index, first full week of January | planned |
 
 Grid order (Product Lead, 29 Oct): feed posts alternate paper and violet. From the launch: Thu 29 Oct paper, Fri 30 Oct violet, Mon 2 Nov paper, Wed 4 Nov violet, Fri 6 Nov paper, Mon 9 Nov violet, Wed 11 Nov paper, Fri 13 Nov paper (car slide first, Product Lead 8 Nov), Mon 16 Nov paper, Wed 18 Nov violet, Fri 20 Nov paper, Mon 23 Nov violet, Wed 25 Nov paper, Fri 27 Nov violet (checked 22 Nov), Mon 30 Nov paper, Wed 2 Dec violet, Fri 4 Dec skipped, so Mon 7 Dec paper, Wed 9 Dec violet, Fri 11 Dec skipped, so Mon 14 Dec paper, Wed 16 Dec violet, Fri 18 Dec paper (checked 13 Dec), Mon 21 Dec violet, Wed 23 Dec paper, Fri 25 Dec violet (checked 20 Dec), Mon 28 Dec paper. The business-pages What's new post waits until Weber & Weber has listings on its page (it showed none on 29 Oct).

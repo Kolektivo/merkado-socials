@@ -2,6 +2,23 @@
 
 What the numbers and the Product Lead's edits taught us. The weekly run adds a dated entry at the top. Keep each entry short: findings, one change to try, and the result of last week's change.
 
+## 27 Dec 2026: weekly run, week 52 numbers
+
+Numbers (Metricool, read 27 Dec):
+- Nothing was published in week 52: none of the five drafts was approved. Instagram reach was 0 or 1 a day from 21 to 26 Dec; followers stayed at 21 (Instagram) and 9 (Facebook).
+- Week 51 a week later: homes for sale under XCG 500.000 Instagram 12 (49 views), Facebook 4; cars under XCG 15.000 Instagram 10 (34 views), Facebook 5; landlords seller post Instagram 9 (18 views), Facebook 2.
+- 28 days: the homes carousel is the best feed post on Instagram (12), the cars carousel second (10). One share (plans, 9 Dec), no saves or comments.
+
+Findings:
+1. A week without an approval is a week without reach. The approval step, not content, decided the result.
+2. Under-a-price carousels lead on both networks: the two week 51 bargain carousels hold first and second place on Instagram over 28 days and out-reach the guide, plans and Island Index posts (6 to 7).
+3. Read numbers after a week, not after two days: the cars carousel went from 6 to 10 on Instagram and from 1 to 5 on Facebook.
+4. Days and times: Facebook best time (20 to 27 Dec) is unchanged (Wednesday 12:00 15.834, Monday 10:00 15.247). Instagram still returns no data. No move.
+5. Supply and data: 351 cars and 1.125 properties (527 on 20 Dec; 46 agency sources). For merkado-cw: a private seller's Ford Edge and GLE450 show other mileages in their own descriptions (43.861 vs 46.831 km, 53.900 vs 52.900 km); RE/MAX's Montaña pool is still under construction; CuraCars' Trax 2024 may be in miles. In our own tools, `market_scan.py picks home` returns nothing and home price changes are logged with seller "native": it reads the map endpoint, which no longer seems to carry the fields it needs. Use `/api/real-estate` instead (a script fix, needs the Product Lead's OK).
+
+Change to try next week: none to the schedule. Content test: SUVs under XCG 35.000 with two owner-listed cars (Fri 1 Jan) against the cars under XCG 15.000 carousel (Instagram 10 after a week), if its images can be made.
+Result of last week's change (just-added native cars on Monday): not tested, the post was not published.
+
 ## 20 Dec 2026: weekly run, week 51 numbers and the 8-week review
 
 Numbers (Metricool, posts 14 to 20 Dec, read 20 Dec):

@@ -136,9 +136,9 @@ Planned by the weekly run on Sun 27 Dec. Captions, checks and Metricool ids: `ca
 
 | Date | Time | Slot | Template | Content | Angle | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| Mon 28 Dec | 12:15 | Feed (violet) | Real estate carousel (4 slides) | 2-bedroom rentals under XCG 3.000: Hanenberg (Moret), Montaña (RE/MAX), Cas Cora (Keller Williams) | Bargain | drafted |
-| Tue 29 Dec | 19:00 | Story | S2 (style B) | 2010 Mazda BT-50, XCG 11.900,-, Carteam Willemstad | Just added, pickup under XCG 15.000 | planned (no image: Figma read-only) |
-| Wed 30 Dec | 12:15 | Feed (paper) | M5 | Island numbers: 351 cars and 1.125 properties, live counts 27 Dec | Data, milestone | planned (no image: Figma read-only) |
+| Wed 30 Dec (was Mon 28) | 12:15 | Feed (violet) | Real estate carousel (4 slides) | 2-bedroom rentals under XCG 3.000: Hanenberg (Moret), Montaña (RE/MAX), Cas Cora (Keller Williams) | Bargain | drafted |
+| Tue 29 Dec | 19:00 | Story | S2 (style B) | 2010 Mazda BT-50, XCG 11.900,-, Carteam Willemstad | Just added, pickup under XCG 15.000 | skipped (no image: Figma still read-only 29 Dec) |
+| Wed 30 Dec | 12:15 | Feed (paper) | M5 | Island numbers: 351 cars and 1.125 properties, live counts 27 Dec | Data, milestone | not made (Figma still read-only 29 Dec); its slot goes to the rentals carousel |
 | Thu 31 Dec | 19:00 | Story | M2 layout, story size | Sell it on Merkado (monthly Sell story, 26 Nov image) | Sellers | drafted |
 | Fri 1 Jan | 12:15 | Feed (violet) | Car carousel (5 slides) | SUVs under XCG 35.000: Ford Escape 2004 and Haval H6 2019 (private sellers), Changan CX70 2023 (Economic) | Native listings, price drop | planned (no image: Figma read-only) |
 
